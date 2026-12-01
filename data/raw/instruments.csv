@@ -1,0 +1,6 @@
+instrument_id,ticker,instrument_name,asset_type,currency
+INST_001,AAPL,Apple Inc.,EQUITY,USD
+INST_002,MSFT,Microsoft Corporation,EQUITY,USD
+INST_003,NVDA,NVIDIA Corporation,EQUITY,USD
+INST_004,AMZN,Amazon.com Inc.,EQUITY,USD
+INST_005,JPM,JPMorgan Chase & Co.,EQUITY,USD

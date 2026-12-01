@@ -1,0 +1,6 @@
+counterparty_id,counterparty_name,counterparty_type
+CP_001,Northstar Securities,BROKER
+CP_002,Meridian Capital,BANK
+CP_003,Atlas Financial,FINANCIAL_INSTITUTION
+CP_004,Summit Brokerage,BROKER
+CP_005,Bluepeak Investments,OTHER
